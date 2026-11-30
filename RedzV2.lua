@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/bloxfruitsnokey/Redz/refs/heads/main/Redz/v5.luau"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/redzx999/redzhub/refs/heads/main/mainvn.luau"))()
