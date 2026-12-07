@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru751/scriptdz/refs/heads/main/Matrix1.lua"))()
+loadstring(game:HttpGet("https://flowauth.net/v1/loaders/matrixhubbfhub.lua"))()
