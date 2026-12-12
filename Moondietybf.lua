@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://moondiety.com/loader"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru751/Finderpet/refs/heads/main/monnbfvw.lua"))()
