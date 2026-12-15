@@ -209,6 +209,6 @@ env[CLEANUP]=function()
 end
 -- Exact original link supplied by the user; executed only on the user's client.
 local success,err=pcall(function()
-    loadstring(game:HttpGet("https://flowauth.net/v1/loaders/7127262d4b6b41eb2262d06ab94b3432.lua"))()
+    loadstring(game:HttpGet("https://flowauth.net/v1/loaders/4f341326e4d0e82e56b5bfcb374c5531.lua"))()
 end)
 if not success then warn("Project Yielding loader: "..tostring(err)) end
