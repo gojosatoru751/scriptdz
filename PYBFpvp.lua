@@ -1,2 +1,1 @@
-repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
-loadstring(game:HttpGet("https://gitlab.com/zkay404-group/ProjectYielding/-/raw/main/BFPvP"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru751/Finderpet/refs/heads/main/PYAIMBOTBF.lua"))()
