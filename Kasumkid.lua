@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/RenjiYuusei/javhdz/refs/heads/main/heovl.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru751/Finderpet/refs/heads/main/Kasumirealkid.lua"))()
