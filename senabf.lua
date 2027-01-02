@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru751/scriptdz/refs/heads/main/sena(1).lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru751/Finderpet/refs/heads/main/Senabloxf.lua"))()
